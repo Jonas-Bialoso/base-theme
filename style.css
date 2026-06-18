@@ -1,0 +1,19 @@
+/*
+Theme Name: Base Theme
+Theme URI: https://github.com/Jonas-Bialoso/base-theme
+Author: Artemis Digital
+Author URI: https://artemisdigital.net
+Description: Tema base/starter — infraestrutura reutilizável (options completo, CPTs Depoimentos e Logos, blog com filtros AJAX, helpers, theme.js, cache-bust por nome de arquivo, no-cache de HTML, Git Updater). Estilo neutro: por projeto troca-se o assets/css/main.css pelo design do Figma. Prefixo placeholder "bsx"/"BSX" — rode setup.js p/ renomear ao iniciar um projeto.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: bsx
+GitHub Theme URI: https://github.com/Jonas-Bialoso/base-theme
+Primary Branch: main
+
+O CSS real do tema está em assets/css/main.css (enfileirado via functions.php).
+Este arquivo existe apenas para o cabeçalho obrigatório do WordPress.
+*/

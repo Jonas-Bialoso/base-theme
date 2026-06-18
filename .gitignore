@@ -1,0 +1,6 @@
+node_modules/
+profile/
+assets/css/main.*.css
+assets/js/theme.*.js
+dist/
+*.zip
